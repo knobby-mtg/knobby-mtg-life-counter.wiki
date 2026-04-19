@@ -9,18 +9,18 @@ This page covers the tools available from the main menu.
 
 From there, you can open Dice, Timer, Event Log, and Rename All.
 
-## Use the Turn Timer
+## Use the Timer
 
 1. Open the main menu.
 2. Tap Tools.
 3. Tap Timer.
 
-This starts the turn timer and returns to the main screen.
+This starts the game timer and returns to the main screen.
 
 While the timer is visible on the single-player life screen:
 
 1. Tap the turn readout.
-2. The app advances to the next turn and restarts the timer for that turn.
+2. The app advances to the next turn.
 
 ## Roll the D20
 
